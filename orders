@@ -1,0 +1,13 @@
+DoorDash - Order Management Module
+
+Feature: Customer Order Management
+
+1. Allow customers to place orders.
+2. Generate unique order IDs.
+3. Send orders to restaurants.
+4. Display order preparation status.
+5. Allow eligible orders to be cancelled.
+6. Maintain customer order history.
+
+Status: Development completed
+Version: 1.0
