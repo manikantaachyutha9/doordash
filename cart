@@ -1,0 +1,13 @@
+DoorDash - Shopping Cart Module
+
+Feature: Shopping Cart Management
+
+1. Add food items to the shopping cart.
+2. Remove food items from the cart.
+3. Update item quantities.
+4. Calculate subtotal and applicable taxes.
+5. Calculate delivery and service charges.
+6. Proceed to checkout.
+
+Status: Development completed
+Version: 1.0
