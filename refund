@@ -1,0 +1,13 @@
+DoorDash - Refund Management Module
+
+Feature: Customer Refund Processing
+
+1. Allow customers to request refunds.
+2. Validate refund eligibility.
+3. Support partial and full refunds.
+4. Process refunds to the original payment method.
+5. Generate refund transaction IDs.
+6. Notify customers about refund status.
+
+Status: Development completed
+Version: 1.0
