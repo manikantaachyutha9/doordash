@@ -1,0 +1,13 @@
+DoorDash - Restaurant Menu Module
+
+Feature: Menu Management
+
+1. Display available restaurants.
+2. Display food items and prices.
+3. Categorize food items.
+4. Display food descriptions and pictures.
+5. Display item availability.
+6. Support food customization.
+
+Status: Development completed
+Version: 1.0
