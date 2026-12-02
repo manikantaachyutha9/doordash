@@ -1,0 +1,12 @@
+DoorDash - User Registration Module
+
+Feature: Customer Account Creation
+
+1. Allow users to register using email or mobile number.
+2. Validate customer information.
+3. Verify mobile number using OTP.
+4. Prevent duplicate account registration.
+5. Send account registration confirmation.
+
+Status: Development completed
+Version: 1.0
