@@ -1,0 +1,13 @@
+DoorDash - Dasher Management Module
+
+Feature: Delivery Partner Management
+
+1. Register new delivery partners.
+2. Verify delivery partner information.
+3. Assign delivery orders to available Dashers.
+4. Allow Dashers to accept or reject orders.
+5. Track completed deliveries.
+6. Calculate delivery partner earnings.
+
+Status: Development completed
+Version: 1.0
